@@ -1,0 +1,2 @@
+SUS-001|CASE-2024-001|John Doe|34|9876543210|Financial Gain|Was at home|Under Investigation
+SUS-002|CASE-2024-002|Mani|18|9465577892|firing|CCTV footage|Under Investigation

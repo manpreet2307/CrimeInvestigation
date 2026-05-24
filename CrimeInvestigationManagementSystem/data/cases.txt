@@ -1,0 +1,2 @@
+CASE-2024-001|Bank Robbery at Central Avenue|A major bank robbery at the Central Avenue branch.|Central Avenue|2024-03-15|Under Investigation|DET-001|SUS-001|EVD-001
+CASE-2024-002|Firing|a man did firing in sector 26|chandigarh secotr - 26 , blvd club|2007-11-23|Open|null|SUS-002|
